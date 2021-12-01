@@ -17,7 +17,7 @@ Learn how to set up and utilize our project here.
        pip install backtesting
        pip install matplotlib
        pip install plotly
-       pip install psaw
+       pip install praw
        pip install textblob
        pip install tweepy
        pip install fastquant
