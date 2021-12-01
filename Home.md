@@ -31,16 +31,24 @@ This will create a MongoDB instance on LocalHost. **It is easily viewed through 
 
 
 #### API Tokens
-TDA
+The current version requires both TDA and Coinbase Pro tokens to run. With some edits that can be trimmed to make it function without one or the other.
+
+**TDA**
+
 [TD Ameritrade for Developers](https://developer.tdameritrade.com/)
 
-Coinbase Pro Sandbox
+**Coinbase Pro Sandbox**
+
 Set up an account through [Coinbase Pro Sandbox](https://public.sandbox.pro.coinbase.com/)
 After that, log in and navigate to your API settings [API](https://public.sandbox.pro.coinbase.com/profile/api)
 Create a new API Key with at least view permissions.
-Use the API Key to fill in the [SandboxKey.py](The-Grinch/CBProScripts/SandboxKey.py) file settings
- 
+Use the API Key to fill in the [SandboxKey.py](https://github.com/connorfewin/The-Grinch/blob/main/CBProScripts/SandboxKey.py) file settings
 
 ### Using The Grinch
 
+1. Intialize the database by running app.py
+    - It should pop up a small box like this: ![updateButton](https://student2.cs.appstate.edu/tripptd/Capstone/updateButton.png)
+    - click that button to initialize the database with the price history of each stock in your TDA watchlist and any available pair from the CBPro 
+account.
 
+2. Now that the Database has relevant data, you can utilize scripts from [WebsiteVisual](https://github.com/connorfewin/The-Grinch/tree/main/WebsiteVisual) to the same data displayed on our website. Make sure to switch the code near the end from making html figures to showing the plotly plots.
