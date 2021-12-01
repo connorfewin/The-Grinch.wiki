@@ -51,4 +51,4 @@ Use the API Key to fill in the [SandboxKey.py](https://github.com/connorfewin/Th
     - click that button to initialize the database with the price history of each stock in your TDA watchlist and any available pair from the CBPro 
 account.
 
-2. Now that the Database has relevant data, you can utilize scripts from [WebsiteVisual](https://github.com/connorfewin/The-Grinch/tree/main/WebsiteVisual) to the same data displayed on our website. Make sure to switch the code near the end from making html figures to showing the plotly plots.
+2. Now that the Database has relevant data, you can utilize scripts from [WebsiteVisual](https://github.com/connorfewin/The-Grinch/tree/main/WebsiteVisual) to view the same data displayed on our website. Make sure to switch the code near the end from making html figures to showing the plotly plots.
