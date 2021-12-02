@@ -31,7 +31,7 @@ This will create a MongoDB instance on LocalHost. **It is easily viewed through 
 
 
 #### API Tokens
-The current version requires both TDA and Coinbase Pro tokens to run. With some edits that can be trimmed to make it function without one or the other.
+The current version requires both TDA, Coinbase Pro, and Reddit tokens to run. With some edits that can be trimmed to make it function without one or the other.
 
 **TDA**
 
